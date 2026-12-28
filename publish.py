@@ -11,7 +11,7 @@ Nine days make a cycle: eyes 1 to 8 take one vision a day, and eye 9 joins those
 import datetime as dt, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).parent
-START = dt.date(2026, 12, 28)
+START = dt.date(2026, 12, 29)
 LIMIT = {"en": 46, "ko": 27, "ja": 27}   # letters in a line
 TITLE = {"en": 28, "ko": 16, "ja": 14}
 SCRIPT = {"en": r"[A-Za-z]", "ko": r"[가-힣]", "ja": r"[ぁ-んァ-ヶ一-龯]"}
