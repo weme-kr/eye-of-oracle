@@ -1,0 +1,61 @@
+{
+ "eye": 1,
+ "date": "2026-12-29",
+ "en": {
+  "title": "A Voice on Paper",
+  "stanzas": [
+   [
+    "A voice has grown small enough",
+    "to print on a scrap of paper.",
+    "A child pastes it to a jar of plums."
+   ],
+   [
+    "The black squares say good evening,",
+    "a little hoarse.",
+    "Her grandmother says good evening back,"
+   ],
+   [
+    "then turns the jar on its shelf",
+    "so the paper faces the kitchen."
+   ]
+  ]
+ },
+ "ko": {
+  "title": "종이에 찍힌 목소리",
+  "stanzas": [
+   [
+    "목소리가 작아지고 작아져",
+    "종잇조각 하나에 찍혔다.",
+    "아이가 그것을 매실 단지에 붙인다."
+   ],
+   [
+    "까만 네모들이 조금 쉰 소리로",
+    "저녁 인사를 건넨다.",
+    "할머니는 오냐, 하고 받는다."
+   ],
+   [
+    "그러고는 선반 위의 단지를 돌려",
+    "종이가 부엌을 보게 해 둔다."
+   ]
+  ]
+ },
+ "ja": {
+  "title": "紙に刷られた声",
+  "stanzas": [
+   [
+    "声がどんどん小さくなって",
+    "紙きれ一枚に刷られた。",
+    "子どもがそれを 梅の瓶に貼る。"
+   ],
+   [
+    "黒い四角たちが すこしかすれて",
+    "こんばんは、と言う。",
+    "祖母は はいはい、と返す。"
+   ],
+   [
+    "それから棚の瓶をまわして",
+    "紙を台所のほうへ向けてやる。"
+   ]
+  ]
+ }
+}

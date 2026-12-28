@@ -1,63 +1,63 @@
 {
- "latest": null,
- "updated": null,
+ "latest": 0,
+ "updated": "2026-12-29",
  "visions": [
   {
-   "date": null,
+   "date": "2026-12-29",
    "en": {
-    "title": "The Borrowed Tongue",
+    "title": "A Voice on Paper",
     "stanzas": [
      [
-      "The machine has eaten every word",
-      "and is still hungry."
+      "A voice has grown small enough",
+      "to print on a scrap of paper.",
+      "A child pastes it to a jar of plums."
      ],
      [
-      "At the edge of the fire",
-      "a woman turns one small sentence in her mouth,",
-      "asking whether it was ever hers."
+      "The black squares say good evening,",
+      "a little hoarse.",
+      "Her grandmother says good evening back,"
      ],
      [
-      "Speed has gone ahead, carrying the lamp.",
-      "Meaning walks behind it, barefoot,",
-      "in the dark."
+      "then turns the jar on its shelf",
+      "so the paper faces the kitchen."
      ]
     ]
    },
    "ko": {
-    "title": "빌려 온 혀",
+    "title": "종이에 찍힌 목소리",
     "stanzas": [
      [
-      "기계는 세상의 말을 모두 삼키고도",
-      "여전히 허기져 있다."
+      "목소리가 작아지고 작아져",
+      "종잇조각 하나에 찍혔다.",
+      "아이가 그것을 매실 단지에 붙인다."
      ],
      [
-      "불가에 앉은 한 여인이",
-      "작은 문장 하나를 입안에 굴리며",
-      "이것이 내 것이었는지 묻는다."
+      "까만 네모들이 조금 쉰 소리로",
+      "저녁 인사를 건넨다.",
+      "할머니는 오냐, 하고 받는다."
      ],
      [
-      "속도는 등불을 들고 먼저 떠났다.",
-      "의미는 맨발로",
-      "그 뒤의 어둠을 걸어온다."
+      "그러고는 선반 위의 단지를 돌려",
+      "종이가 부엌을 보게 해 둔다."
      ]
     ]
    },
    "ja": {
-    "title": "借りものの舌",
+    "title": "紙に刷られた声",
     "stanzas": [
      [
-      "機械は世のことばをすべて呑み",
-      "なお飢えている。"
+      "声がどんどん小さくなって",
+      "紙きれ一枚に刷られた。",
+      "子どもがそれを 梅の瓶に貼る。"
      ],
      [
-      "火のそばで ひとりの女が",
-      "小さな一文を口にふくみ",
-      "これは私のものだったかと問う。"
+      "黒い四角たちが すこしかすれて",
+      "こんばんは、と言う。",
+      "祖母は はいはい、と返す。"
      ],
      [
-      "速さは灯を提げて先に発った。",
-      "意味は裸足で",
-      "そのうしろの闇を歩いてくる。"
+      "それから棚の瓶をまわして",
+      "紙を台所のほうへ向けてやる。"
      ]
     ]
    }
