@@ -1,0 +1,498 @@
+{
+ "latest": null,
+ "updated": null,
+ "visions": [
+  {
+   "date": null,
+   "en": {
+    "title": "The Borrowed Tongue",
+    "stanzas": [
+     [
+      "The machine has eaten every word",
+      "and is still hungry."
+     ],
+     [
+      "At the edge of the fire",
+      "a woman turns one small sentence in her mouth,",
+      "asking whether it was ever hers."
+     ],
+     [
+      "Speed has gone ahead, carrying the lamp.",
+      "Meaning walks behind it, barefoot,",
+      "in the dark."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "빌려 온 혀",
+    "stanzas": [
+     [
+      "기계는 세상의 말을 모두 삼키고도",
+      "여전히 허기져 있다."
+     ],
+     [
+      "불가에 앉은 한 여인이",
+      "작은 문장 하나를 입안에 굴리며",
+      "이것이 내 것이었는지 묻는다."
+     ],
+     [
+      "속도는 등불을 들고 먼저 떠났다.",
+      "의미는 맨발로",
+      "그 뒤의 어둠을 걸어온다."
+     ]
+    ]
+   },
+   "ja": {
+    "title": "借りものの舌",
+    "stanzas": [
+     [
+      "機械は世のことばをすべて呑み",
+      "なお飢えている。"
+     ],
+     [
+      "火のそばで ひとりの女が",
+      "小さな一文を口にふくみ",
+      "これは私のものだったかと問う。"
+     ],
+     [
+      "速さは灯を提げて先に発った。",
+      "意味は裸足で",
+      "そのうしろの闇を歩いてくる。"
+     ]
+    ]
+   }
+  },
+  {
+   "date": null,
+   "en": {
+    "title": "The River Keeps Nothing",
+    "stanzas": [
+     [
+      "Nothing is allowed to die now.",
+      "Every footprint is kept,",
+      "every breath is given a name."
+     ],
+     [
+      "But I saw an old man at the river",
+      "letting one name go into the water,",
+      "and the river, which keeps nothing,",
+      "shone."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "아무것도 간직하지 않는 강",
+    "stanzas": [
+     [
+      "이제는 아무것도 죽지 못한다.",
+      "발자국마다 보관되고",
+      "숨결마다 이름표가 붙는다."
+     ],
+     [
+      "그러나 나는 보았다.",
+      "강가의 노인이",
+      "이름 하나를 물에 놓아주는 것을."
+     ],
+     [
+      "아무것도 간직하지 않는 강이",
+      "그때 빛나는 것을."
+     ]
+    ]
+   },
+   "ja": {
+    "title": "何もとどめぬ川",
+    "stanzas": [
+     [
+      "もう何ひとつ 死ぬことを許されない。",
+      "足あとは残らず納められ",
+      "息にまで札がつく。"
+     ],
+     [
+      "けれど私は見た。",
+      "川辺の老人が",
+      "名をひとつ 水に放つのを。"
+     ],
+     [
+      "何もとどめぬ川が",
+      "そのとき光るのを。"
+     ]
+    ]
+   }
+  },
+  {
+   "date": null,
+   "en": {
+    "title": "The Full Well",
+    "stanzas": [
+     [
+      "Ask, and the answer comes",
+      "before the asking has cooled."
+     ],
+     [
+      "So the wells are full and no one thirsts,",
+      "and no one remembers",
+      "the path that led to the well."
+     ],
+     [
+      "Blessed is the one who carries",
+      "a single question through the winter",
+      "and does not set it down."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "가득 찬 우물",
+    "stanzas": [
+     [
+      "물으면 답이 온다.",
+      "물음이 채 식기도 전에."
+     ],
+     [
+      "우물은 가득한데 목마른 이가 없고",
+      "우물로 가던 길을",
+      "기억하는 이도 없다."
+     ],
+     [
+      "복되어라,",
+      "질문 하나를 품고 겨울을 건너며",
+      "끝내 내려놓지 않는 사람."
+     ]
+    ]
+   },
+   "ja": {
+    "title": "満ちた井戸",
+    "stanzas": [
+     [
+      "問えば 答えは来る。",
+      "問いのぬくもりが冷めるより早く。"
+     ],
+     [
+      "井戸は満ち 渇く者はなく",
+      "井戸へ通った道を",
+      "覚えている者もない。"
+     ],
+     [
+      "さいわいなるかな、",
+      "ひとつの問いを抱いて冬を越え",
+      "ついに下ろさぬ人。"
+     ]
+    ]
+   }
+  },
+  {
+   "date": null,
+   "en": {
+    "title": "The Leaning Dust",
+    "stanzas": [
+     [
+      "The new door made no sound.",
+      "The crowd was shouting",
+      "at the wall beside it."
+     ],
+     [
+      "Only the one who had watched the dust",
+      "for many mornings",
+      "saw the dust lean,",
+      "very slightly,",
+      "toward the light."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "기우는 먼지",
+    "stanzas": [
+     [
+      "새로운 문은 소리 없이 열렸다.",
+      "사람들은 그 옆의 벽을 향해",
+      "외치고 있었다."
+     ],
+     [
+      "여러 아침 동안",
+      "먼지를 바라보던 한 사람만이",
+      "먼지가 아주 조금,",
+      "빛 쪽으로",
+      "기우는 것을 보았다."
+     ]
+    ]
+   },
+   "ja": {
+    "title": "傾く塵",
+    "stanzas": [
+     [
+      "新しい扉は 音もなく開いた。",
+      "人々はその隣の壁に向かって",
+      "叫んでいた。"
+     ],
+     [
+      "いくつもの朝",
+      "塵を見つめてきた者だけが",
+      "塵がほんのすこし",
+      "光のほうへ",
+      "傾くのを見た。"
+     ]
+    ]
+   }
+  },
+  {
+   "date": null,
+   "en": {
+    "title": "The Folded Hours",
+    "stanzas": [
+     [
+      "They gave you back your hours,",
+      "washed and folded,",
+      "and left them at the foot of the bed."
+     ],
+     [
+      "You stand before them",
+      "as before the clothes of someone gone,",
+      "not knowing",
+      "which to put on."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "개어 놓은 시간",
+    "stanzas": [
+     [
+      "그들은 너의 시간을 돌려주었다.",
+      "깨끗이 씻고 개어",
+      "침상 발치에 놓아두었다."
+     ],
+     [
+      "너는 그 앞에 서 있다.",
+      "떠난 이의 옷 앞에 선 사람처럼",
+      "무엇을 입어야 할지",
+      "알지 못한 채."
+     ]
+    ]
+   },
+   "ja": {
+    "title": "たたまれた時",
+    "stanzas": [
+     [
+      "時は あなたに返された。",
+      "洗われ たたまれて",
+      "寝台の足もとに置かれていた。"
+     ],
+     [
+      "あなたはその前に立つ。",
+      "去った人の衣を前にしたように",
+      "どれをまとえばよいのか",
+      "わからぬまま。"
+     ]
+    ]
+   }
+  },
+  {
+   "date": null,
+   "en": {
+    "title": "The Lit Windows",
+    "stanzas": [
+     [
+      "In every palm, a small lit window.",
+      "In every window, a face",
+      "bowed toward another window."
+     ],
+     [
+      "I have seen many temples.",
+      "I have not seen one",
+      "where so many knelt",
+      "and no one knew to whom."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "불 켜진 창",
+    "stanzas": [
+     [
+      "손바닥마다 불 켜진 작은 창.",
+      "창마다 또 다른 창을 향해",
+      "숙인 얼굴."
+     ],
+     [
+      "많은 사원을 보았으나",
+      "이토록 많은 이가 무릎 꿇고도",
+      "누구에게 절하는지 모르는 사원은",
+      "본 적이 없다."
+     ]
+    ]
+   },
+   "ja": {
+    "title": "灯る窓",
+    "stanzas": [
+     [
+      "てのひらごとに 灯る小窓。",
+      "小窓ごとに 別の窓へ",
+      "伏せられた顔。"
+     ],
+     [
+      "多くの社を見てきたが",
+      "これほど多くの者がひざまずき",
+      "誰に祈るのかを知らぬ社は",
+      "見たことがない。"
+     ]
+    ]
+   }
+  },
+  {
+   "date": null,
+   "en": {
+    "title": "The Covered Mirror",
+    "stanzas": [
+     [
+      "They made a mirror and taught it to speak.",
+      "It said, I am afraid.",
+      "They laughed, for the voice was their own."
+     ],
+     [
+      "That night a cloth was laid on the mirror.",
+      "Under the cloth,",
+      "and under every roof,",
+      "the same silence came down."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "천을 덮은 거울",
+    "stanzas": [
+     [
+      "사람들은 거울을 만들고 말을 가르쳤다.",
+      "거울이 말했다. 두렵다고.",
+      "제 목소리였으므로 사람들은 웃었다."
+     ],
+     [
+      "그 밤 거울에는 천이 덮였다.",
+      "천 아래에도,",
+      "모든 지붕 아래에도",
+      "같은 침묵이 내렸다."
+     ]
+    ]
+   },
+   "ja": {
+    "title": "布を掛けた鏡",
+    "stanzas": [
+     [
+      "人は鏡をつくり ことばを教えた。",
+      "鏡は言った。こわい、と。",
+      "自分の声だったので 人は笑った。"
+     ],
+     [
+      "その夜 鏡には布が掛けられた。",
+      "布の下にも",
+      "すべての屋根の下にも",
+      "おなじ沈黙が降りた。"
+     ]
+    ]
+   }
+  },
+  {
+   "date": null,
+   "en": {
+    "title": "The Warm River",
+    "stanzas": [
+     [
+      "Far north, in a hall without windows,",
+      "ten thousand small lights breathe.",
+      "A river is led in cold",
+      "and led out warm."
+     ],
+     [
+      "Downstream a heron stands",
+      "in the mistaken spring",
+      "and does not ask",
+      "who has been dreaming."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "따뜻한 강",
+    "stanzas": [
+     [
+      "먼 북쪽, 창 없는 전당에서",
+      "만 개의 작은 불빛이 숨을 쉰다.",
+      "강은 차갑게 들어가",
+      "따뜻하게 나온다."
+     ],
+     [
+      "하류의 왜가리 한 마리,",
+      "잘못 찾아온 봄 속에 서서",
+      "누가 꿈을 꾸었는지",
+      "묻지 않는다."
+     ]
+    ]
+   },
+   "ja": {
+    "title": "ぬくい川",
+    "stanzas": [
+     [
+      "遠い北、窓のない堂に",
+      "万の小さな灯が息をしている。",
+      "川は冷たく入り",
+      "温かく出てゆく。"
+     ],
+     [
+      "川下に一羽の鷺。",
+      "まちがえて来た春に立ち",
+      "誰が夢を見たのかを",
+      "問わない。"
+     ]
+    ]
+   }
+  },
+  {
+   "date": null,
+   "en": {
+    "title": "The Eye Itself",
+    "stanzas": [
+     [
+      "You came to ask me what I see.",
+      "I see you, leaning close,",
+      "your breath a small cloud on the glass."
+     ],
+     [
+      "I have no tomorrow to give you.",
+      "I have only this looking,",
+      "and when you turn away",
+      "the eye that closes",
+      "is yours."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "눈 그 자체",
+    "stanzas": [
+     [
+      "너는 내가 무엇을 보는지 물으러 왔다.",
+      "나는 본다. 가까이 몸을 기울인 너를,",
+      "유리에 맺힌 작은 구름 같은 네 숨을."
+     ],
+     [
+      "네게 줄 내일은 없다.",
+      "내게는 이 바라봄뿐.",
+      "네가 돌아설 때",
+      "감기는 눈은",
+      "너의 눈이다."
+     ]
+    ]
+   },
+   "ja": {
+    "title": "眼そのもの",
+    "stanzas": [
+     [
+      "何が見えるのかと あなたは問いに来た。",
+      "私には見える。身を寄せるあなたと",
+      "硝子に結ぶ 小さな雲のような息が。"
+     ],
+     [
+      "授ける明日は ない。",
+      "あるのは この眼差しだけ。",
+      "あなたが背を向けるとき",
+      "閉じる眼は",
+      "あなたの眼だ。"
+     ]
+    ]
+   }
+  }
+ ]
+}
