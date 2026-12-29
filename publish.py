@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
 """Check the nine visions of a day and put them on the site.
 
-  python3 publish.py --today               today's date in Korea, and whether it is already published
+  python3 publish.py --start               all that is needed before writing: date, style, what was used lately
   python3 publish.py draft.json --check    only check the draft
   python3 publish.py draft.json            check the draft and publish it for today
-  python3 publish.py draft.json --replace  the same, over visions already published today
+  python3 publish.py draft.json --push     the same, then wait for 7:48 in Seoul (nine minutes at most) and push
+  python3 publish.py draft.json --replace  publish over visions already published today
 
 A draft is a list of nine visions, in order:
   [{"en": {"title": "...", "stanzas": [["line", ...], ...]}, "ko": {...}, "ja": {...}}, ...]
 All nine are new every day. The ninth joins the other eight and is the one the site opens with.
 """
-import datetime as dt, json, pathlib, re, sys
+import datetime as dt, json, pathlib, re, subprocess, sys, time
 
 ROOT = pathlib.Path(__file__).parent
 LIMIT = {"en": 46, "ko": 27, "ja": 27}   # letters in a line
@@ -46,6 +47,28 @@ def check(draft):
     return bad
 
 
+def git(*a):
+    return subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True)
+
+
+def push(today, title):
+    now = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=9)
+    left = (now.replace(hour=7, minute=48, second=0, microsecond=0) - now).total_seconds()
+    if 0 < left <= 3600:
+        time.sleep(min(left, 540))
+    git("add", "visions.json", f"archive/{today}.json")
+    git("-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com", "commit", "-m", f"{today}: {title}")
+    done = git("push", "origin", "HEAD:main")
+    if done.returncode:
+        git("-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com", "pull", "--rebase", "origin", "main")
+        done = git("push", "origin", "HEAD:main")
+    here = git("rev-parse", "HEAD").stdout.strip()
+    there = git("ls-remote", "origin", "refs/heads/main").stdout.split("\t")[0]
+    if done.returncode or here != there:
+        sys.exit("NOT PUBLISHED, the push failed:\n" + done.stderr)
+    print("Published: the site shows it within about five minutes.")
+
+
 def main():
     args = sys.argv[1:]
     files = [a for a in args if not a.startswith("--")]
@@ -54,6 +77,12 @@ def main():
     done = all(v["date"] == today for v in data["visions"])
     if not files:
         print(json.dumps({"date": today, "already_published": done}))
+        if "--start" in args and not done:
+            print("\n" + (ROOT / "STYLE.md").read_text("utf-8"))
+            print("# Used in the last two weeks (title: first line). Do not repeat.")
+            for f in sorted((ROOT / "archive").glob("*.json"))[-14:]:
+                vs = json.loads(f.read_text("utf-8"))["visions"]
+                print(f.stem, " / ".join(f"{v['en']['title']}: {v['en']['stanzas'][0][0]}" for v in vs))
         return
     draft = json.loads(pathlib.Path(files[0]).read_text("utf-8"))
     if not isinstance(draft, list) or len(draft) != 9:
@@ -84,7 +113,10 @@ def main():
     write(ROOT / "visions.json", {"latest": 8, "updated": today, "visions": visions})
     (ROOT / "archive").mkdir(exist_ok=True)
     write(ROOT / "archive" / f"{today}.json", {"date": today, "visions": visions})
-    print(f"Nine visions published for {today}. The ninth: {draft[8]['en']['title']}")
+    title = draft[8]["en"]["title"]
+    print(f"Nine visions ready for {today}. The ninth: {title}")
+    if "--push" in args:
+        push(today, title)
 
 
 main()
