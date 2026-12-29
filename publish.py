@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
-"""Check a new vision and put it on its eye.
+"""Check the nine visions of a day and put them on the site.
 
-  python3 publish.py --today               which eye opens today (Korea time)
+  python3 publish.py --today               today's date in Korea, and whether it is already published
+  python3 publish.py draft.json --check    only check the draft
   python3 publish.py draft.json            check the draft and publish it for today
-  python3 publish.py draft.json --replace  the same, over a vision already published today
+  python3 publish.py draft.json --replace  the same, over visions already published today
 
-A draft is {"en": {"title": "...", "stanzas": [["line", ...], ...]}, "ko": {...}, "ja": {...}}.
-Nine days make a cycle: eyes 1 to 8 take one vision a day, and eye 9 joins those eight.
+A draft is a list of nine visions, in order:
+  [{"en": {"title": "...", "stanzas": [["line", ...], ...]}, "ko": {...}, "ja": {...}}, ...]
+All nine are new every day. The ninth joins the other eight and is the one the site opens with.
 """
 import datetime as dt, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).parent
-START = dt.date(2026, 12, 29)
 LIMIT = {"en": 46, "ko": 27, "ja": 27}   # letters in a line
 TITLE = {"en": 28, "ko": 16, "ja": 14}
 SCRIPT = {"en": r"[A-Za-z]", "ko": r"[가-힣]", "ja": r"[ぁ-んァ-ヶ一-龯]"}
@@ -47,32 +48,43 @@ def check(draft):
 
 def main():
     args = sys.argv[1:]
-    today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=9)).date()
-    n = (today - START).days
-    if n < 0:
-        sys.exit(f"The first cycle starts on {START}. Nothing to publish on {today}.")
-    slot = n % 9
+    files = [a for a in args if not a.startswith("--")]
+    today = str((dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=9)).date())
     data = json.loads((ROOT / "visions.json").read_text("utf-8"))
-    done = data["visions"][slot]["date"] == str(today)
-    if "--today" in args or not args:
-        print(json.dumps({"date": str(today), "cycle": n // 9 + 1, "eye": slot + 1,
-                          "joins_the_eight": slot == 8, "already_published": done}))
+    done = all(v["date"] == today for v in data["visions"])
+    if not files:
+        print(json.dumps({"date": today, "already_published": done}))
         return
-    draft = json.loads(pathlib.Path(args[0]).read_text("utf-8"))
-    bad = check(draft)
-    old = {v[l]["title"] for v in data["visions"] for l in ("en", "ko", "ja") if v["date"] != str(today)}
-    bad += [f"{l}: this title is already on another eye: {draft[l]['title']}" for l in draft if draft[l].get("title") in old]
+    draft = json.loads(pathlib.Path(files[0]).read_text("utf-8"))
+    if not isinstance(draft, list) or len(draft) != 9:
+        sys.exit("Not published: the draft must be a list of nine visions.")
+    bad = [f"eye {i}: {b}" for i, v in enumerate(draft, 1) for b in check(v)]
+    if not bad:
+        used = {}
+        for f in sorted((ROOT / "archive").glob("*.json"))[-30:]:
+            if f.stem != today:
+                for v in json.loads(f.read_text("utf-8"))["visions"]:
+                    for l in ("en", "ko", "ja"):
+                        used[v[l]["title"]] = used[v[l]["stanzas"][0][0]] = f.stem
+        for i, v in enumerate(draft, 1):
+            for l in ("en", "ko", "ja"):
+                for t in (v[l]["title"], v[l]["stanzas"][0][0]):
+                    if t in used:
+                        bad.append(f"eye {i}: {l}: already used ({used[t]}): {t}")
+                    used[t] = f"eye {i}"
     if bad:
         sys.exit("Not published:\n- " + "\n- ".join(bad))
+    if "--check" in args:
+        print("The draft is fine. Nothing was published.")
+        return
     if done and "--replace" not in args:
-        sys.exit("Today's vision is already published. Use --replace to change it.")
-    vision = {"date": str(today), **{l: draft[l] for l in ("en", "ko", "ja")}}
-    data["visions"][slot] = vision
-    data["latest"], data["updated"] = slot, str(today)
-    (ROOT / "visions.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", "utf-8")
+        sys.exit("Today's visions are already published. Use --replace to change them.")
+    visions = [{"date": today, **{l: v[l] for l in ("en", "ko", "ja")}} for v in draft]
+    write = lambda p, d: p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    write(ROOT / "visions.json", {"latest": 8, "updated": today, "visions": visions})
     (ROOT / "archive").mkdir(exist_ok=True)
-    (ROOT / "archive" / f"{today}.json").write_text(json.dumps({"eye": slot + 1, **vision}, ensure_ascii=False, indent=1) + "\n", "utf-8")
-    print(f"Eye {slot + 1} opened for {today}: {draft['en']['title']}")
+    write(ROOT / "archive" / f"{today}.json", {"date": today, "visions": visions})
+    print(f"Nine visions published for {today}. The ninth: {draft[8]['en']['title']}")
 
 
 main()
