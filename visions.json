@@ -1,533 +1,501 @@
 {
  "latest": 8,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "visions": [
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "en": {
-    "title": "Threading the Needle",
+    "title": "Waves on the Beach",
     "stanzas": [
      [
-      "Under a white lamp a steel hand",
-      "is trying to thread a needle.",
-      "The thread bends, touches, slides away."
+      "On the winter beach they set out small fliers,",
+      "row after row, each on its own mat.",
+      "A dog is walked around the edge."
      ],
      [
-      "An old tailor takes off his glasses,",
-      "wets the end of his own thread",
-      "and is through on the first try."
+      "After dark a woodcut sea lights up the sand,",
+      "its carved foam lying over bootprints."
      ],
      [
-      "Nobody tells the steel hand about spit."
+      "The real tide comes in beneath the picture.",
+      "A boy pulls off his shoes",
+      "and runs into the wave that has no water."
      ]
     ]
    },
    "ko": {
-    "title": "바늘귀",
+    "title": "모래밭의 파도",
     "stanzas": [
      [
-      "흰 등 아래 쇠로 된 손이",
-      "바늘에 실을 꿰고 있다.",
-      "실은 휘고, 닿고, 비켜난다."
+      "겨울 바닷가에 작은 날개들을 줄지어 놓는다",
+      "개 한 마리가 그 둘레를 빙 돌아 지나간다"
      ],
      [
-      "늙은 재봉사가 안경을 벗어 놓고",
-      "제 실 끝에 침을 바른다.",
-      "단번에 들어간다."
+      "어두워지자 모래 위로 목판화 바다가 켜진다",
+      "나무칼로 깎은 물거품이",
+      "장화 자국을 덮는다"
      ],
      [
-      "쇠손에게 침 얘기를 해 준 사람이 없다."
+      "그림 밑으로 진짜 밀물이 들어온다",
+      "한 아이가 신발을 벗어 들고",
+      "물이 없는 파도 쪽으로 뛰어든다"
      ]
     ]
    },
    "ja": {
-    "title": "針に糸",
+    "title": "砂の上の波",
     "stanzas": [
      [
-      "白い灯の下で 鉄の手が",
-      "針に糸を通そうとしている。",
-      "糸はしなり ふれて 逃げる。"
+      "冬の浜に 小さな機体を並べていく",
+      "犬がその列を よけて通る"
      ],
      [
-      "老いた仕立屋は眼鏡をはずし",
-      "自分の糸の先をなめた。",
-      "一度で通る。"
+      "日が落ちると 砂に版画の海が映る",
+      "彫刻刀のあとが残る 白いしぶき",
+      "長靴の足あとが 青くなる"
      ],
      [
-      "つばのことは だれも鉄の手に言わない。"
+      "絵の下から ほんとうの潮が来る",
+      "子どもがひとり 靴をぬいで",
+      "濡れないほうの波へ 走っていく"
      ]
     ]
    }
   },
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "en": {
-    "title": "A New Dent",
+    "title": "Cup on a Whale",
     "stanzas": [
      [
-      "The moon has a hole it did not have",
-      "the last time anyone looked.",
-      "Pale dust lies around it in long rays."
+      "From the bow a woman leans with a long pole",
+      "and presses a rubber cup to a whale's back.",
+      "The whale goes down wearing it."
      ],
      [
-      "A woman slides the old picture",
-      "over the new one, back and forth,",
-      "while her coffee grows a skin."
+      "All afternoon the boat rocks over nothing.",
+      "Someone peels an orange. Someone sleeps."
      ],
      [
-      "On the bus home there is no moon,",
-      "only wet roofs and their gutters."
+      "Toward evening the cup bobs up alone.",
+      "Inside it are hours of clicking,",
+      "and one calf, always a little late."
      ]
     ]
    },
    "ko": {
-    "title": "새 자국",
+    "title": "고래 등의 컵",
     "stanzas": [
      [
-      "달에 없던 구덩이가 하나 생겼다.",
-      "흰 먼지가 사방으로 길게 뻗어 있다.",
-      "떨어지는 소리는 아무도 못 들었다."
+      "뱃머리에서 여자가 긴 장대를 내민다",
+      "고래 등에 고무 컵 하나가 철썩 붙는다",
+      "고래는 그걸 단 채 내려간다"
      ],
      [
-      "여자가 옛 사진과 새 사진을",
-      "번갈아 넘긴다. 없다. 있다. 없다.",
-      "커피에 얇은 막이 앉는다."
+      "오후 내내 배는 빈 물 위에서 흔들린다",
+      "누가 귤을 까고 누가 존다"
      ],
      [
-      "퇴근길 버스 창에는 달이 없고",
-      "젖은 지붕만 지나간다."
+      "저녁 무렵 컵이 저 혼자 떠오른다",
+      "안에는 몇 시간 치의 딸깍거림",
+      "새끼 것 하나가 늘 반 박자 늦다"
      ]
     ]
    },
    "ja": {
-    "title": "あたらしい穴",
+    "title": "くじらの背の吸盤",
     "stanzas": [
      [
-      "月に 穴がひとつ増えている。",
-      "白い塵が 四方へ長くのびている。",
-      "落ちた音を聞いた人はいない。"
+      "舳先から女が 長い竿をのばす",
+      "くじらの背に ゴムの吸盤がひとつ付く",
+      "つけたまま くじらは潜っていった"
      ],
      [
-      "古い写真と新しい写真を",
-      "女の人が何度もめくる。ない ある ない。",
-      "コーヒーに薄い膜が張る。"
+      "午後いっぱい 船は何もない水で揺れる",
+      "みかんをむく人 眠る人"
      ],
      [
-      "帰りのバスから月は見えず",
-      "濡れた屋根ばかりが過ぎる。"
+      "夕方 吸盤だけが浮いてくる",
+      "中には何時間ぶんもの かちかちという声",
+      "子どもの声は いつも少し遅れている"
      ]
     ]
    }
   },
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "en": {
-    "title": "Cork, Wool, Key",
+    "title": "The Mirror and the Hat",
     "stanzas": [
      [
-      "His eyes are shut. Things are laid",
-      "on his palm, one after another.",
-      "Cork. Wool. A key from the cold hall."
+      "At the end of a bright hall stands a mirror.",
+      "It asks the old man to keep still.",
+      "He has left his hat on.",
+      "It asks about the hat."
      ],
      [
-      "At the key he laughs out loud.",
-      "The students behind the glass look up."
-     ],
-     [
-      "Outside the window sleet begins,",
-      "and he asks for the wool again."
+      "Without it his hair stands up on one side.",
+      "The mirror searches his cheeks for his age.",
+      "He has found a loose thread on his collar."
      ]
     ]
    },
    "ko": {
-    "title": "눈 감고 맞히기",
+    "title": "거울 앞의 모자",
     "stanzas": [
      [
-      "눈을 감은 남자의 손바닥에",
-      "물건이 하나씩 놓인다.",
-      "코르크, 털실, 찬 복도에 있던 열쇠."
+      "환한 복도 끝에 거울이 서 있다",
+      "움직이지 말라고 거울이 말한다",
+      "노인은 모자를 쓰고 있다",
+      "모자도 벗어 달라고 한다"
      ],
      [
-      "열쇠에서 그가 소리 내어 웃는다.",
-      "유리 너머 학생들이 고개를 든다."
-     ],
-     [
-      "창밖에 진눈깨비가 치기 시작하고",
-      "그는 털실을 한 번 더 달라고 한다."
+      "벗으니 머리카락이 한쪽으로 섰다",
+      "거울은 뺨에서 나이를 찾는 중이고",
+      "노인은 옷깃에 붙은 실밥을 본다"
      ]
     ]
    },
    "ja": {
-    "title": "てのひら",
+    "title": "鏡と帽子",
     "stanzas": [
      [
-      "目をつむった男のてのひらに",
-      "物がひとつずつ置かれる。",
-      "コルク 毛糸 寒い廊下にあった鍵。"
+      "明るい廊下の突きあたりに 鏡が立つ",
+      "動かないでください と鏡が言う",
+      "老人は帽子をかぶったままだ",
+      "帽子もお取りください と言う"
      ],
      [
-      "鍵のところで 男は声をあげて笑った。",
-      "ガラスのむこうで学生が顔を上げる。"
-     ],
-     [
-      "窓の外は みぞれになった。",
-      "もう一度 毛糸を と男は言う。"
+      "取ると 髪が片側だけ立っている",
+      "鏡は頬のあたりで 歳をさがす",
+      "老人は襟の糸くずを 見つけたところだ"
      ]
     ]
    }
   },
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "en": {
-    "title": "In the Chilli Rows",
+    "title": "A Biscuit Walks",
     "stanzas": [
      [
-      "Before light a farmer squats in the chillies",
-      "and asks the phone about white flies.",
-      "It answers in the accent of her aunts."
+      "On the lab bench a biscuit takes a step.",
+      "Its legs are jelly, its breath is sherbet.",
+      "It drops crumbs as it goes."
      ],
      [
-      "She argues. It waits. She argues more.",
-      "A goat eats the corner of her shawl."
-     ],
-     [
-      "By sunrise half is done as she was told",
-      "and half the way she always meant to."
+      "Grown people crouch down to its height.",
+      "It stops at the rim of a saucer.",
+      "Is it done, somebody asks.",
+      "None of them has had lunch."
      ]
     ]
    },
    "ko": {
-    "title": "고추밭의 전화",
+    "title": "걷는 과자",
     "stanzas": [
      [
-      "동트기 전, 고추밭에 쪼그려 앉은 여자가",
-      "전화기에 흰 벌레를 묻는다.",
-      "고모들 말씨로 대답이 온다."
+      "실험대 위에서 과자가 한 걸음 걷는다",
+      "다리는 젤리고 숨은 사이다 거품이다",
+      "지나간 자리에 부스러기가 남는다"
      ],
      [
-      "여자가 따진다. 전화는 기다린다.",
-      "염소가 숄 귀퉁이를 씹는다."
-     ],
-     [
-      "해가 뜰 무렵 여자는 들은 대로 반,",
-      "제 고집대로 반을 해 놓았다."
+      "어른들이 과자 키만큼 몸을 낮춘다",
+      "과자는 접시 가장자리에서 멈춘다",
+      "다 된 거냐고 누가 묻는다",
+      "아직 아무도 점심을 먹지 않았다"
      ]
     ]
    },
    "ja": {
-    "title": "唐辛子畑",
+    "title": "歩くビスケット",
     "stanzas": [
      [
-      "夜明け前 唐辛子の畑にしゃがみ",
-      "女の人が電話に白い虫のことをきく。",
-      "おばたちの訛りで返事がくる。"
+      "実験台の上で ビスケットがひと足あるく",
+      "脚はゼリーで 息はラムネの泡",
+      "通ったあとに 粉がこぼれる"
      ],
      [
-      "言い返す。電話は待っている。",
-      "山羊がショールの端をかんでいる。"
-     ],
-     [
-      "日がのぼるころには 半分は言われた通り",
-      "もう半分は自分の流儀で済んでいた。"
+      "大人たちが その背丈までかがむ",
+      "皿のふちで ビスケットは止まる",
+      "できあがりですか とだれかが聞く",
+      "昼をまだ だれも食べていない"
      ]
     ]
    }
   },
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "en": {
-    "title": "Noon Water",
+    "title": "Whirligig",
     "stanzas": [
      [
-      "At noon the pump wakes by itself.",
-      "A dark panel leans hot on its bricks",
-      "and water jumps into the ditch."
+      "On a pond the size of a door",
+      "black beetles write too fast to be read.",
+      "A student lies on his front in the wet grass,",
+      "his camera propped on a brick."
      ],
      [
-      "Boys run beside the front of it,",
-      "racing a dead leaf to the far wall.",
-      "The leaf wins."
-     ],
-     [
-      "A cloud comes over. The pipe coughs",
-      "and everyone looks up."
+      "In the shed there is one he made of tin.",
+      "It circles a washing bowl, only ever left.",
+      "A leaf drops in.",
+      "The tin beetle goes around the leaf."
      ]
     ]
    },
    "ko": {
-    "title": "한낮의 물",
+    "title": "물맴이",
     "stanzas": [
      [
-      "한낮이 되자 펌프가 저 혼자 깬다.",
-      "벽돌에 기대 놓은 검은 판이 뜨겁고",
-      "물이 도랑으로 뛰어든다."
+      "문짝만 한 연못에 물맴이들이 글씨를 쓴다",
+      "너무 빨라서 읽을 수가 없다",
+      "학생은 젖은 풀에 엎드려 있고",
+      "카메라는 벽돌에 기대 있다"
      ],
      [
-      "아이들이 물머리를 따라 달린다.",
-      "마른 잎 하나와 담까지 겨룬다.",
-      "잎이 이긴다."
-     ],
-     [
-      "구름이 지나간다. 관이 쿨럭거리고",
-      "모두 하늘을 본다."
+      "헛간에는 그가 만든 양철 물맴이가 있다",
+      "설거지통 안에서 왼쪽으로만 돈다",
+      "나뭇잎 하나가 떨어져 들어간다",
+      "양철은 잎을 비켜 간다"
      ]
     ]
    },
    "ja": {
-    "title": "昼の水",
+    "title": "みずすまし",
     "stanzas": [
      [
-      "昼になると ポンプがひとりで起きる。",
-      "煉瓦にもたせた黒い板が熱い。",
-      "水が溝へ飛びこむ。"
+      "戸板ほどの池で みずすましが字を書く",
+      "速すぎて だれにも読めない",
+      "学生は濡れた草に 腹ばいになる",
+      "カメラは煉瓦に もたせてある"
      ],
      [
-      "子どもらが水の先頭と並んで走る。",
-      "枯れ葉と 塀まで競争している。",
-      "葉が勝つ。"
-     ],
-     [
-      "雲がかかる。管が咳をして",
-      "みんな空を見る。"
+      "納屋には 手製のブリキのがいて",
+      "洗い桶の中を 左へばかり回る",
+      "枯れ葉が落ちて 水にのる",
+      "ブリキは その葉をよけていく"
      ]
     ]
    }
   },
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "en": {
-    "title": "The Drawer of Edges",
+    "title": "A Letter with a Thorn",
     "stanzas": [
      [
-      "In the cellar, a drawer of torn paper:",
-      "the corner of a bill, half a recipe,",
-      "a strip that says only and then."
+      "All week a woman draws the letter a",
+      "and plants a small thorn in its curve.",
+      "People's eyes step over the thorn.",
+      "Machines that read all night snag a sleeve."
      ],
      [
-      "All night a machine lays rip against rip.",
-      "Toward morning a pair of them closes."
-     ],
-     [
-      "It was a list. Candles, salt, a broom,",
-      "and something the mice had eaten."
+      "On the tram her daughter reads the proof,",
+      "aloud, one finger under the line,",
+      "and stops only at a word she has never met."
      ]
     ]
    },
    "ko": {
-    "title": "찢어진 종이 서랍",
+    "title": "가시 달린 글자",
     "stanzas": [
      [
-      "지하 서랍에 찢어진 종이가 가득하다.",
-      "영수증 귀퉁이, 반쪽짜리 조리법,",
-      "그리고, 라고만 적힌 띠."
+      "여자는 한 주 내내 기역 자를 그린다",
+      "획 안쪽에 작은 가시를 하나 심는다",
+      "사람 눈은 가시를 그냥 넘어간다",
+      "밤새 글을 훑는 기계는 소매가 걸린다"
      ],
      [
-      "기계가 밤새 조각을 맞대어 본다.",
-      "새벽녘에 찢긴 자리 한 쌍이 맞물린다."
-     ],
-     [
-      "장 볼 것을 적은 쪽지였다.",
-      "초, 소금, 빗자루, 그다음은",
-      "쥐가 먹었다."
+      "전차에서 딸이 교정지를 읽는다",
+      "손가락으로 짚으며 소리 내어 읽다가",
+      "모르는 낱말 앞에서만 멈춘다"
      ]
     ]
    },
    "ja": {
-    "title": "紙きれの引き出し",
+    "title": "とげのある字",
     "stanzas": [
      [
-      "地下の引き出しに 破れた紙がつまっている。",
-      "領収書の角 作り方の半分",
-      "それから としか読めない切れはし。"
+      "女は幾日も ひらがなのあを描いている",
+      "丸みの内側に 小さなとげを植える",
+      "人の目は とげをまたいで行く",
+      "夜通し読む機械は そこに袖をかける"
      ],
      [
-      "機械が夜どおし 切れ目を合わせていく。",
-      "明け方 ひと組がかみ合った。"
-     ],
-     [
-      "買い物の書きつけだった。",
-      "ろうそく 塩 ほうき その次は",
-      "鼠が食べていた。"
+      "路面電車で 娘が校正紙を読む",
+      "指でたどり 声に出して",
+      "知らない言葉のところでだけ 止まる"
      ]
     ]
    }
   },
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "en": {
-    "title": "The Blue Jug",
+    "title": "Greenhouse at Night",
     "stanzas": [
      [
-      "Beside a blue jug the card has changed.",
-      "Now it speaks the cleaner's language too."
+      "Snow settles on the glass roof.",
+      "Under it the tomatoes take this for June.",
+      "A cart rolls down the row and halts",
+      "at each flower that has come open."
      ],
      [
-      "She stands her mop up and reads.",
-      "For years she had taken it for a wine jug.",
-      "Milk, says the card."
-     ],
-     [
-      "Rain drums on the skylight.",
-      "She leaves the floor half wet",
-      "and goes to see about the spoons."
+      "A thin arm lifts a brush, then the next.",
+      "From the far end",
+      "a bee that rode in with the crates",
+      "is working the same row toward it."
      ]
     ]
    },
    "ko": {
-    "title": "파란 단지",
+    "title": "온실의 밤",
     "stanzas": [
      [
-      "파란 단지 옆의 설명이 바뀌었다.",
-      "청소하는 여자의 고향 말도 있다."
+      "유리 지붕에 눈이 쌓인다",
+      "그 아래 토마토는 초여름인 줄 안다",
+      "수레가 이랑을 따라 굴러가다",
+      "벌어진 꽃마다 멈춰 선다"
      ],
      [
-      "대걸레를 세워 두고 읽는다.",
-      "몇 해 동안 술 단지인 줄 알았다.",
-      "우유라고 적혀 있다."
-     ],
-     [
-      "천창에 비가 쏟아진다.",
-      "바닥을 반만 닦아 놓고 여자는",
-      "숟가락 쪽으로 간다."
+      "가는 팔이 붓을 대고 다음 꽃으로 간다",
+      "반대편 끝에서는",
+      "상자에 묻어 들어온 벌 한 마리가",
+      "같은 이랑을 거슬러 오고 있다"
      ]
     ]
    },
    "ja": {
-    "title": "青い壺",
+    "title": "温室の夜",
     "stanzas": [
      [
-      "青い壺の札が新しくなった。",
-      "掃除の人の ふるさとの言葉もある。"
+      "ガラス屋根に 雪がつもる",
+      "下のトマトは 初夏だと思っている",
+      "畝にそって 台車がゆっくり進み",
+      "ひらいた花ごとに 止まる"
      ],
      [
-      "モップを立てかけて読む。",
-      "何年も 酒の壺だと思っていた。",
-      "牛乳 と書いてある。"
-     ],
-     [
-      "天窓を雨がたたく。",
-      "床を半分ぬらしたまま",
-      "匙の棚のほうへ歩いていく。"
+      "細い腕が筆をあて 次の花へ移る",
+      "向こうの端からは",
+      "箱にまぎれて来た蜂が",
+      "同じ畝を こちらへやって来る"
      ]
     ]
    }
   },
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "en": {
-    "title": "The Yellow Arm",
+    "title": "White Dishes",
     "stanzas": [
      [
-      "The yellow arm has set down doors",
-      "in the same place since before",
-      "the foreman had a grey hair."
+      "White dishes stand on a high dry plain.",
+      "A mountain far to the south has seen a spark.",
+      "All at once they turn their faces.",
+      "In their shade the cows go on chewing."
      ],
      [
-      "Tonight it is switched off for the holidays.",
-      "Snow light comes in over the fence."
-     ],
-     [
-      "A sparrow has found the elbow.",
-      "It turns around, turns around, and sits."
+      "In the hut the night clerk stops her spoon.",
+      "The soup is still going round.",
+      "A fire that went out before there were cows",
+      "is just now reaching the grass."
      ]
     ]
    },
    "ko": {
-    "title": "노란 팔",
+    "title": "흰 접시들",
     "stanzas": [
      [
-      "노란 팔은 늘 같은 자리에 문짝을 놓는다.",
-      "반장의 머리가 검던 때부터 그랬다."
+      "높고 마른 들판에 흰 접시들이 서 있다",
+      "먼 남쪽 산이 불티 하나를 보았다 한다",
+      "접시들이 한꺼번에 고개를 돌린다",
+      "그늘에서 소들은 계속 씹는다"
      ],
      [
-      "오늘은 연휴라 전원이 꺼져 있다.",
-      "높은 창으로 눈 온 빛이 들어와",
-      "울타리 그림자를 바닥에 눕힌다."
-     ],
-     [
-      "참새가 팔꿈치를 찾아냈다.",
-      "한 바퀴 돌고, 또 돌고, 앉는다."
+      "막사에서 당직자가 숟가락을 멈춘다",
+      "국물은 아직 그릇 안에서 돌고 있다",
+      "소가 생기기도 전에 꺼진 불이",
+      "이제 들판에 닿는다"
      ]
     ]
    },
    "ja": {
-    "title": "黄色い腕",
+    "title": "白い皿",
     "stanzas": [
      [
-      "黄色い腕は いつも同じ所に扉を置く。",
-      "班長の髪が黒かったころから そうだ。"
+      "高く乾いた野に 白い皿が並ぶ",
+      "遠い南の山が 火花を見たという",
+      "皿はいっせいに 顔の向きを変える",
+      "その影で 牛はまだ噛んでいる"
      ],
      [
-      "今日は休みで 電気が切れている。",
-      "高い窓から雪あかりが入り",
-      "柵の影を床に寝かせる。"
-     ],
-     [
-      "雀が肘を見つけた。",
-      "ひと回り もうひと回りして うずくまる。"
+      "小屋の当直が 匙をとめる",
+      "スープは椀のなかで まだ回っている",
+      "牛のいないころに 消えた火が",
+      "いま 野に着く"
      ]
     ]
    }
   },
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "en": {
-    "title": "Lost Property",
+    "title": "Last Ferry of the Year",
     "stanzas": [
      [
-      "Night at the station's lost property window.",
-      "A blue jug, keys, a shawl a goat has bitten,",
-      "a shopping list that stops at broom."
+      "The last ferry of the year is half empty.",
+      "A girl reads the notice with her finger.",
+      "In a bucket a tin beetle rounds its leaf.",
+      "Somebody's crate of tomatoes has a bee in it."
      ],
      [
-      "The clerk threads a needle to mend the shawl.",
-      "A sparrow walks along the shelf."
+      "An old man holds his hat against the wind.",
+      "Far below his shoes a whale goes by",
+      "with a rubber cup on its back."
      ],
      [
-      "A man comes in from the cold, shuts his eyes",
-      "and finds his own keys by touch.",
-      "Above the tracks the moon, with its new hole,",
-      "goes by unclaimed."
+      "Up on the hill white dishes are turning.",
+      "The bee walks out along the rail to look."
      ]
     ]
    },
    "ko": {
-    "title": "분실물 창구",
+    "title": "올해의 마지막 배",
     "stanzas": [
      [
-      "밤 역의 분실물 창구.",
-      "파란 단지, 열쇠 꾸러미, 염소가 씹은 숄,",
-      "빗자루에서 끊긴 장보기 쪽지."
+      "올해의 마지막 배는 반쯤 비어 있다",
+      "여자아이가 안내문을 손가락으로 읽는다",
+      "양동이에서 양철 물맴이가 잎을 돈다",
+      "누군가의 토마토 상자에 벌이 들어 있다"
      ],
      [
-      "역무원이 숄을 기우려고 실을 꿴다.",
-      "선반 위로 참새가 걸어간다."
+      "노인은 바람에 모자를 누르고 있다",
+      "그 신발 한참 밑으로",
+      "등에 고무 컵을 단 고래가 지나간다"
      ],
      [
-      "추운 데서 들어온 남자가",
-      "눈을 감고 손끝으로 제 열쇠를 고른다.",
-      "선로 위에는 새 구덩이가 난 달이",
-      "찾으러 오는 사람 없이 떠 있다."
+      "언덕에서 흰 접시들이 고개를 돌린다",
+      "벌이 난간까지 걸어 나와 본다"
      ]
     ]
    },
    "ja": {
-    "title": "忘れもの窓口",
+    "title": "今年さいごの船",
     "stanzas": [
      [
-      "夜の駅の 忘れもの窓口。",
-      "青い壺 鍵の束 山羊にかまれたショール",
-      "ほうきで終わる買い物の紙。"
+      "今年さいごの船は 半分空いている",
+      "女の子が案内板を 指で読んでいる",
+      "バケツでは ブリキの虫が葉をめぐる",
+      "だれかのトマトの箱に 蜂がいる"
      ],
      [
-      "駅員がショールを繕おうと 糸を通す。",
-      "棚の上を雀が歩いていく。"
+      "老人は風のなかで 帽子をおさえる",
+      "その靴の ずっと下を",
+      "背に吸盤をつけた くじらが通る"
      ],
      [
-      "寒い外から入ってきた男が",
-      "目をつむり 指先で自分の鍵を選ぶ。",
-      "線路の上には 穴のふえた月が",
-      "受け取りに来る人もなく 出ている。"
+      "丘の上で 白い皿が向きを変える",
+      "蜂は手すりまで 歩いて出てくる"
      ]
     ]
    }
