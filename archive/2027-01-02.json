@@ -1,0 +1,548 @@
+{
+ "date": "2027-01-02",
+ "visions": [
+  {
+   "date": "2027-01-02",
+   "en": {
+    "title": "The Sill",
+    "stanzas": [
+     [
+      "The new one has stopped at the kitchen door.",
+      "The floor rises there by the width of a thumb.",
+      "It looks down at the strip of worn oak."
+     ],
+     [
+      "A cat steps over, and back, and over.",
+      "On the stove the lid begins to rattle."
+     ],
+     [
+      "It lifts a knee, sets the knee down again.",
+      "Somebody has put out slippers for it,",
+      "toes pointing in."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "문지방",
+    "stanzas": [
+     [
+      "새로 온 이가 부엌 앞에 멈춰 있다",
+      "바닥이 엄지 하나만큼 솟은 자리다",
+      "닳은 나무를 오래 내려다본다"
+     ],
+     [
+      "고양이가 넘어갔다 넘어왔다 다시 넘어간다",
+      "가스불 위에서 냄비 뚜껑이 달그락댄다"
+     ],
+     [
+      "무릎을 들었다가 도로 내린다",
+      "누가 실내화 한 켤레를 내놓았다",
+      "코가 부엌 쪽을 보고 있다"
+     ]
+    ]
+   },
+   "ja": {
+    "title": "敷居",
+    "stanzas": [
+     [
+      "新入りが台所の手前で止まっている",
+      "床が親指ほど高くなるところ",
+      "すり減った木を じっと見おろす"
+     ],
+     [
+      "猫がまたぎ 戻り またまたぐ",
+      "鍋のふたが かたかた鳴りだす"
+     ],
+     [
+      "膝を上げて また下ろす",
+      "だれかがスリッパを出しておいた",
+      "つま先を台所に向けて"
+     ]
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "en": {
+    "title": "The Black Pane",
+    "stanzas": [
+     [
+      "The lift is too small. They take the stairs.",
+      "On every landing the black pane swallows",
+      "a bicycle, a fern, a boy in one sock."
+     ],
+     [
+      "Turn it, says the man below. Turn it more.",
+      "Plaster comes off the corner like flour."
+     ],
+     [
+      "By noon it hangs there, wider than the bed.",
+      "Unplugged, it shows the room to itself",
+      "and a mover drinking water from the tap."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "검은 유리",
+    "stanzas": [
+     [
+      "승강기에 안 들어가 계단으로 올린다",
+      "층마다 검은 유리가",
+      "자전거와 화분과 양말 한 짝 신은 아이를 삼킨다"
+     ],
+     [
+      "돌려요, 더 돌려, 아래쪽 사람이 외친다",
+      "벽 모서리에서 횟가루가 떨어진다"
+     ],
+     [
+      "한낮에야 침대보다 넓은 것이 벽에 걸렸다",
+      "아직 꺼진 화면 속에서",
+      "인부가 수돗물을 받아 마신다"
+     ]
+    ]
+   },
+   "ja": {
+    "title": "黒い板",
+    "stanzas": [
+     [
+      "エレベーターに入らず 階段で運ぶ",
+      "踊り場ごとに 黒い板が映す",
+      "自転車 鉢植え 片方だけ靴下の子"
+     ],
+     [
+      "まわして もっと と下の男が言う",
+      "壁の角から漆喰の粉が落ちる"
+     ],
+     [
+      "昼すぎ 寝台より広いものが壁に掛かる",
+      "まだ何もつかない面のなかで",
+      "運び屋が蛇口の水を飲んでいる"
+     ]
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "en": {
+    "title": "Unclaimed Carpet",
+    "stanzas": [
+     [
+      "All down the hall they are hammering.",
+      "Only this square stays bare, red carpet",
+      "with tape where the walls would have gone."
+     ],
+     [
+      "An electrician lies down on it at midnight,",
+      "boots off, cap over his face.",
+      "A forklift slows and goes around."
+     ],
+     [
+      "Near his elbow a sparrow,",
+      "shut in since the morning deliveries,",
+      "is pulling at a thread."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "빈자리의 카펫",
+    "stanzas": [
+     [
+      "전시장 끝까지 망치 소리다",
+      "이 네모만 비어 있다 붉은 카펫 위에",
+      "벽이 설 뻔한 자리마다 테이프가 붙었다"
+     ],
+     [
+      "자정에 전기공이 거기 눕는다",
+      "장화를 벗고 모자로 얼굴을 덮는다",
+      "지게차가 속도를 줄여 돌아간다"
+     ],
+     [
+      "아침 짐에 섞여 들어온 참새가",
+      "그의 팔꿈치 옆에서",
+      "실오라기를 잡아당긴다"
+     ]
+    ]
+   },
+   "ja": {
+    "title": "空いた区画",
+    "stanzas": [
+     [
+      "会場の奥まで金槌の音",
+      "この四角だけが空いている",
+      "赤い絨毯に 壁になるはずだった線"
+     ],
+     [
+      "真夜中 電気工がそこに寝ころぶ",
+      "靴を脱ぎ 帽子を顔にのせて",
+      "フォークリフトがよけていく"
+     ],
+     [
+      "朝の荷と入ってきた雀が",
+      "男の肘のそばで",
+      "糸を一本 引っぱっている"
+     ]
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "en": {
+    "title": "Green Arrow",
+    "stanzas": [
+     [
+      "An arrow floats in her left lens, pale green.",
+      "She pedals after it through the frost",
+      "with the bread still warm on her back."
+     ],
+     [
+      "Left, it says, at a wall of ivy.",
+      "There used to be a lane here."
+     ],
+     [
+      "She breathes, and the arrow goes white.",
+      "While it clears she hears water",
+      "running somewhere behind the leaves."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "초록 화살표",
+    "stanzas": [
+     [
+      "왼쪽 안경알에 옅은 초록 화살표가 떠 있다",
+      "서리 내린 길을 따라 페달을 밟는다",
+      "등에 진 빵이 아직 따뜻하다"
+     ],
+     [
+      "담쟁이 벽 앞에서 왼쪽이라고 한다",
+      "전에는 골목이 있던 곳이다"
+     ],
+     [
+      "숨을 내쉬자 화살표가 하얗게 흐려진다",
+      "다시 맑아지는 동안",
+      "잎 뒤 어디선가 물소리가 난다"
+     ]
+    ]
+   },
+   "ja": {
+    "title": "緑の矢印",
+    "stanzas": [
+     [
+      "左のレンズに 薄緑の矢印が浮く",
+      "霜の道を それについて漕ぐ",
+      "背中のパンは まだ温かい"
+     ],
+     [
+      "蔦の壁の前で 左 と出る",
+      "むかし路地のあったところ"
+     ],
+     [
+      "息を吐くと 矢印が白く曇る",
+      "晴れるのを待つあいだ",
+      "葉の奥で 水の流れる音がする"
+     ]
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "en": {
+    "title": "Open After Dark",
+    "stanzas": [
+     [
+      "The barber has hung a bulb in the neem tree.",
+      "Panels on the school roof fed it all day.",
+      "Men wait on crates in the warm wind."
+     ],
+     [
+      "He tilts a chin toward the light.",
+      "Hair drops on the sand, black, then grey."
+     ],
+     [
+      "Goats come to see what shines.",
+      "One of them eats the price list."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "밤의 이발소",
+    "stanzas": [
+     [
+      "이발사가 님나무에 전구를 걸었다",
+      "학교 지붕의 판이 종일 모은 볕이다",
+      "더운 바람 속 궤짝에 손님들이 앉아 있다"
+     ],
+     [
+      "턱을 불빛 쪽으로 돌린다",
+      "모래 위에 검은 머리칼, 다음엔 흰 머리칼"
+     ],
+     [
+      "염소들이 빛나는 것을 보러 온다",
+      "한 마리가 요금표를 먹는다"
+     ]
+    ]
+   },
+   "ja": {
+    "title": "夜の床屋",
+    "stanzas": [
+     [
+      "床屋がニームの木に電球を吊るす",
+      "学校の屋根の板が 昼の日をためた",
+      "温い風のなか 客は木箱で待つ"
+     ],
+     [
+      "あごを灯りのほうへ傾ける",
+      "砂に落ちる髪 黒 それから白"
+     ],
+     [
+      "山羊が光るものを見にくる",
+      "一頭が値段表を食べてしまう"
+     ]
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "en": {
+    "title": "Mandarin",
+    "stanzas": [
+     [
+      "The glove hums before it moves.",
+      "Inside it her hand, asleep since autumn,",
+      "is lent a grip."
+     ],
+     [
+      "The mandarin rolls off the tray. Again.",
+      "Sleet ticks on the clinic window."
+     ],
+     [
+      "Then a thumbnail breaks the skin.",
+      "The smell gets to the next bed first.",
+      "A man there opens his eyes and says, winter."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "귤",
+    "stanzas": [
+     [
+      "움직이기 전에 장갑이 낮게 운다",
+      "가을부터 잠든 손이 그 안에서",
+      "쥐는 힘을 빌린다"
+     ],
+     [
+      "귤이 쟁반에서 굴러떨어진다, 또",
+      "창에 진눈깨비가 부딪친다"
+     ],
+     [
+      "엄지손톱이 껍질을 뚫는다",
+      "냄새가 옆 침대에 먼저 닿는다",
+      "누워 있던 남자가 눈을 뜨고 겨울이네, 한다"
+     ]
+    ]
+   },
+   "ja": {
+    "title": "みかん",
+    "stanzas": [
+     [
+      "動くまえに 手袋が低くうなる",
+      "秋から眠ったままの手が",
+      "そのなかで 握る力を借りる"
+     ],
+     [
+      "みかんが盆から落ちる また落ちる",
+      "窓にみぞれが当たっている"
+     ],
+     [
+      "親指の爪が 皮を破る",
+      "匂いは先に隣の寝台へ届き",
+      "男が目をあけて 冬だな と言う"
+     ]
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "en": {
+    "title": "Egret and Tower",
+    "stanzas": [
+     [
+      "Over the marsh the tower keeps its lights on.",
+      "White smoke slides from its side and sinks."
+     ],
+     [
+      "A man in waders does not look up.",
+      "The mullet are running under the fog.",
+      "An egret walks behind him, foot by foot,",
+      "taking what his boots stir loose."
+     ],
+     [
+      "Toward evening the lights go off.",
+      "Tomorrow, says the radio in the truck."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "늪과 탑",
+    "stanzas": [
+     [
+      "늪 건너 탑이 불을 켜고 서 있다",
+      "옆구리에서 흰 김이 흘러 가라앉는다"
+     ],
+     [
+      "장화 신은 남자는 고개를 들지 않는다",
+      "안개 밑으로 숭어가 지나는 때다",
+      "백로가 한 발씩 뒤를 따르며",
+      "장화가 일으킨 것을 집어먹는다"
+     ],
+     [
+      "저녁 무렵 불이 꺼진다",
+      "내일, 하고 트럭의 라디오가 말한다"
+     ]
+    ]
+   },
+   "ja": {
+    "title": "沼と塔",
+    "stanzas": [
+     [
+      "沼のむこう 塔が灯りをつけている",
+      "脇から白い煙が流れて沈む"
+     ],
+     [
+      "胴長の男は顔を上げない",
+      "霧の下を ボラの群れが通るころ",
+      "白鷺が一歩ずつ後ろを歩き",
+      "長靴が起こしたものを拾う"
+     ],
+     [
+      "夕方 灯りが消える",
+      "あした と車のラジオが言う"
+     ]
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "en": {
+    "title": "Fish Scale",
+    "stanzas": [
+     [
+      "It was on the tip of the tweezers",
+      "and now it is gone.",
+      "Everyone in the workshop stops walking."
+     ],
+     [
+      "They go down on their knees with torches.",
+      "A screw, a crumb, a ladybird asleep.",
+      "On the bench the robot waits, chest open."
+     ],
+     [
+      "The youngest finds it at last,",
+      "stuck to her sock, bright as a fish scale."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "양말에 붙은 비늘",
+    "stanzas": [
+     [
+      "족집게 끝에 있었는데",
+      "이제 없다",
+      "작업실의 모두가 걸음을 멈춘다"
+     ],
+     [
+      "손전등을 들고 무릎으로 긴다",
+      "나사 하나, 빵 부스러기, 잠든 무당벌레",
+      "작업대 위 로봇은 가슴을 열고 기다린다"
+     ],
+     [
+      "막내가 마침내 찾는다",
+      "제 양말에 붙어 물고기 비늘처럼 빛난다"
+     ]
+    ]
+   },
+   "ja": {
+    "title": "靴下の鱗",
+    "stanzas": [
+     [
+      "ピンセットの先にあったのに",
+      "もう ない",
+      "工房のだれもが足を止める"
+     ],
+     [
+      "懐中電灯を手に 膝で這う",
+      "ねじ パンくず 眠るてんとう虫",
+      "台の上のロボットは 胸をあけたまま"
+     ],
+     [
+      "いちばん若い人が見つける",
+      "自分の靴下で 魚の鱗のように光るのを"
+     ]
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "en": {
+    "title": "The Barber of the Marsh",
+    "stanzas": [
+     [
+      "A red carpet lies unrolled on the marsh.",
+      "The barber hangs his bulb from a reed pole",
+      "and leans a great black pane against the dark."
+     ],
+     [
+      "Slippers wait where the water begins.",
+      "Mandarin peel drifts by, still curled."
+     ],
+     [
+      "An egret takes the chair.",
+      "He ties the sheet, turns its bill aside.",
+      "In the pane another barber, farther out,",
+      "has already started to cut."
+     ]
+    ]
+   },
+   "ko": {
+    "title": "늪의 이발사",
+    "stanzas": [
+     [
+      "늪 위에 붉은 카펫이 깔려 있다",
+      "이발사가 갈대 장대에 전구를 걸고",
+      "커다란 검은 유리를 어둠에 기대 세운다"
+     ],
+     [
+      "물이 시작되는 곳에 실내화 한 켤레",
+      "귤껍질이 동그랗게 말린 채 떠간다"
+     ],
+     [
+      "백로가 의자에 앉는다",
+      "보자기를 두르고 고개를 불빛에 맞춘다",
+      "유리 속 더 먼 곳의 이발사는",
+      "벌써 가위질을 시작했다"
+     ]
+    ]
+   },
+   "ja": {
+    "title": "沼の床屋",
+    "stanzas": [
+     [
+      "沼に赤い絨毯が敷いてある",
+      "床屋は葦の竿に電球を吊るし",
+      "大きな黒い板を 闇に立てかける"
+     ],
+     [
+      "水のはじまるところにスリッパ",
+      "みかんの皮が 丸まったまま流れる"
+     ],
+     [
+      "白鷺が椅子にすわる",
+      "布を巻き 首を灯りのほうへ傾ける",
+      "板のなか もっと遠くの床屋は",
+      "もう 鋏を動かしている"
+     ]
+    ]
+   }
+  }
+ ]
+}
